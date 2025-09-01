@@ -1,0 +1,11 @@
+from pydantic_settings import BaseSettings, SettingsConfigDict # type: ignore
+
+class Settings(BaseSettings):
+    OAUTH_GOOGLE_CLIENT_ID: str
+    OAUTH_GOOGLE_CLIENT_SECRET: str
+    
+    model_config = SettingsConfigDict(env_file=".env")
+
+
+
+settings = Settings()
